@@ -9,7 +9,7 @@ tags:
 ---
 Welcome to the Campaign
 
-The party has arrived in the border town of **Oakhavenss**, where the rumors of strange lights in the northern woods have put the local militias on high alert.
+The party has arrived in the border town of **Oakhavenszs**, where the rumors of strange lights in the northern woods have put the local militias on high alert.
 
 Active Leads
 
