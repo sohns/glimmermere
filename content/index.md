@@ -2,7 +2,7 @@
 title: Welcome to Glimmermere
 override-filename: index
 share: true
-"shortRepo:": default
+shortRepo: default
 ---
 Welcome to Glimmermere
 
