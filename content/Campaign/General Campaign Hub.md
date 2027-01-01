@@ -13,6 +13,6 @@ The party has arrived in the border town of **Oakhavensss**, where the rumors of
 
 Active Leads
 
-- Investigate the [[/content/Locations/Whispering Woods|Whispering Woods]]
+- Investigate the [[./content/Locations/Whispering Woods|Whispering Woods]]
 - Speak with Captain Vance at the garrison
 
