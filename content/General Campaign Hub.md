@@ -2,6 +2,7 @@
 title: Campaign Overview
 share: true
 shortRepo:
+  - default
 tags:
   - campaign
   - overview
